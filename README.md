@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/jaineshani22-rgb/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/jaineshani22-rgb/Leetcode-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0332-reconstruct-itinerary](https://github.com/jaineshani22-rgb/Leetcode-DSA/tree/master/0332-reconstruct-itinerary) |
+| [2076-process-restricted-friend-requests](https://github.com/jaineshani22-rgb/Leetcode-DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
@@ -525,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/jaineshani22-rgb/Leetcode-DSA/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [2076-process-restricted-friend-requests](https://github.com/jaineshani22-rgb/Leetcode-DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Data Stream
 |  |
 | ------- |
