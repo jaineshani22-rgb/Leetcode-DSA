@@ -2,8 +2,7 @@ class Solution:
     def removeDuplicates(self, nums: List[int]) -> int:
         if len(nums) == 1:
             return 1
-        elif len(nums) == 0:
-            return 0    
+            
 
         i=0
         j=i+1
