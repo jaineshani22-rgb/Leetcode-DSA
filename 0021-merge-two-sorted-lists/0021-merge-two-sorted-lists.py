@@ -5,7 +5,7 @@
 #         self.next = next
 class Solution:
     def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:
-       dummy = ListNode(-1)
+       dummy = ListNode(-1)    
        current = dummy
 
        while list1 and list2:
@@ -13,11 +13,14 @@ class Solution:
             current.next = list1
             list1 = list1.next
         else:
-            current.next = list2
+            current.next =list2
             list2 = list2.next
-        current =current.next
+        current = current.next
        current.next = list1 if list1 else list2
-       return dummy.next         
+       return dummy.next     
+
+
+
 
 
               
