@@ -8,10 +8,11 @@ class Solution:
 
        for i in range(len(base)):
         for word in strs[1:]:
-            if i>= len(word) or word[i] != base[i]:
+            if i >= len(word) or base[i] != word[i]:
                 return result
+
         result += base[i]
-       return result          
+       return result     
 
 
 
