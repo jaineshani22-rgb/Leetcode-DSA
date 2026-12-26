@@ -11,6 +11,7 @@ class Solution:
             if i >= len(word) or word[i] != base[i]:
                 return result
         result += base[i]
-       return result                  
+       return result          
+
 
 
