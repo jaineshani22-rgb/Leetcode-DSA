@@ -1,18 +1,17 @@
 class Solution:
     def maxArea(self, height: List[int]) -> int:    
-      left = 0
-      right = len(height)-1
-      max_water = 0 
+      leftPointer = 0
+      rightPointer = len(height) - 1
+      maxWater = 0
 
-      while left < right:
-        width = right - left
-        min_height = min(height[left],height[right])
-        current_water_area = width * min_height
-        max_water = max(max_water,current_water_area)
+      while(leftPointer < rightPointer):
+        width = rightPointer - leftPointer
+        minHeight = min(height[leftPointer],height[rightPointer])
+        currentWaterArea = width * minHeight
+        maxWater = max(currentWaterArea,maxWater)
 
-        if height[left] < height[right]:
-            left +=1
-        else:
-            right -=1
-      return max_water          
-
+        if height[leftPointer] <= height[rightPointer]:
+            leftPointer += 1
+        else:    
+            rightPointer -= 1
+      return maxWater     
